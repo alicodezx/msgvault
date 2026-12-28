@@ -174,7 +174,7 @@ search separately after the switch.
    You can also point msgvault at a running local, self-hosted, or hosted
    endpoint that you trust. Common local options include
    [Ollama](https://ollama.com),
-   [llama.cpp's `server`](https://github.com/ggerganov/llama.cpp/tree/master/examples/server),
+   [llama.cpp's `server`](https://github.com/ggml-org/llama.cpp/tree/master/tools/server),
    and [LM Studio](https://lmstudio.ai). On an Apple Silicon Mac,
    [`afm`](https://github.com/scouzi1966/maclocal-api) is another option (see
    the tip below). For `api_format = "openai"`, your endpoint must accept
